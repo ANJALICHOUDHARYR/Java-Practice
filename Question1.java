@@ -1,6 +1,6 @@
 public class Question1 {
     public static void main(String[] args) {
-       String Name = "Ram";
+       String Name = "Anjali Degra";
        long mobile_Number = 7892346712l;
        double percent10th = 78.56;
        double percent12th = 68.56;
