@@ -2,8 +2,9 @@
 
 This repository contains my Java practice programs.
 
-## Author 
-- Anjali Choudharyyyy
+## Author
+
+Anjali Choudhary
 
 ## Topics
 
